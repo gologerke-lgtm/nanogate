@@ -1,0 +1,15 @@
+{
+  "name": "nanogate",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js API Gateway, Token-Bucket Rate Limiter, and HMAC Webhook Verifier",
+  "main": "index.js",
+  "bin": {
+    "nanogate": "./bin/nanogate.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": ["api-gateway", "rate-limiter", "webhook", "reverse-proxy", "zero-dependency"],
+  "author": "gologerke-lgtm",
+  "license": "MIT"
+}
